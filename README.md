@@ -8,7 +8,7 @@ One brutally honest changelog line, 160 characters at most, for an everyday habi
 
 The entry:
 
-> v2.4.1 — Fixed: saying 'just one more episode' at 11pm. Known issue: still doing it. Won't fix: the snooze button, which has union protection.
+> v2.4.1 — Fixed: saying 'just one more episode' at 11pm. Known issue: still doing it. Won't fix: the snooze button, with full union protection.
 
 ## Run it
 

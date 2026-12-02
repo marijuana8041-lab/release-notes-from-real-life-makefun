@@ -8,7 +8,7 @@ Deterministic, standard library only, no network access.
 import os
 from pathlib import Path
 
-ENTRY = "v2.4.1 \u2014 Fixed: saying \u2018just one more episode\u2019 at 11pm. Known issue: still doing it. Won\u2019t fix: the snooze button, which has union protection."
+ENTRY = "v2.4.1 \u2014 Fixed: saying \u2018just one more episode\u2019 at 11pm. Known issue: still doing it. Won\u2019t fix: the snooze button, with full union protection."
 
 MAX_CHARS = 160
 
